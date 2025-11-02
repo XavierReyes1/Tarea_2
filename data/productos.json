@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop HP Pavilion",
+    "precio": 899.99,
+    "descripcion": "Laptop con procesador Intel Core i5, 8GB RAM y 256GB SSD",
+    "disponible": true,
+    "fecha_ingreso": "2025-01-15T10:30:00.000Z"
+  },
+  {
+    "id": 2,
+    "nombre": "Mouse Logitech MX Master",
+    "precio": 849.99,
+    "descripcion": "Mouse inalámbrico ergonómico con sensor de alta precisión",
+    "disponible": false,
+    "fecha_ingreso": "2025-01-16T14:20:00.000Z"
+  },
+  {
+    "id": 3,
+    "nombre": "Teclado Mecánico RGB",
+    "precio": 129.99,
+    "descripcion": "Teclado mecánico con switches Cherry MX e iluminación RGB personalizable",
+    "disponible": false,
+    "fecha_ingreso": "2025-01-17T09:15:00.000Z"
+  }
+]

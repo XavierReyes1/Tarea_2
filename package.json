@@ -1,0 +1,17 @@
+{
+  "name": "api-gestion-productos-mvc",
+  "version": "1.0.0",
+  "description": "API RESTful para gestión de productos con arquitectura MVC",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["api", "express", "productos", "rest", "mvc"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
